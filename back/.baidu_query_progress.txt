@@ -1,0 +1,5 @@
+vcf_path=手机号码.vcf
+output_file=
+batch_num=1
+total_batches=1
+error_msg=

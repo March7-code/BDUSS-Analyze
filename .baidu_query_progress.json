@@ -1,0 +1,7 @@
+{
+  "vcf_path": ".\\江西Part1.vcf",
+  "output_file": "2",
+  "batch_num": 495,
+  "total_batches": 1080,
+  "error_msg": "未知错误"
+}

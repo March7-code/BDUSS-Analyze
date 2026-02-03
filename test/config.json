@@ -1,0 +1,19 @@
+{
+    "device": {
+        "device_id": "127.0.0.1:16384",
+        "type": "usb"
+    },
+    "app": {
+        "package_name": "com.baidu.netdisk"
+    },
+    "accounts": [
+        {
+            "name": "账户1",
+            "bduss": "ZBaHc0RjFtYTQ0MVdLSHdJOUhaVnYyOFVYYTQ5bW5hRUtjZTZZUDU5aERJM3BwSUFBQUFBJCQAAAAAAQAAAAEAAABMitugTGRrczk5ODIyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEOWUmlDllJpTX",
+            "stoken": "005f788ad95cad379e70506eb31602596a382a9feb2dd3196c3a7e00d932a9d8",
+            "ptoken": "effbf53b47a028bf6579025547c6928b",
+            "bduid": "1B4163A7C4A82A2637D28160A3819A28",
+            "username": "123"
+        }
+    ]
+}
